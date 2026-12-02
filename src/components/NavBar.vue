@@ -9,6 +9,7 @@ const time = useClock(profile.timezone)
 
 const links = [
   { href: '#work', label: 'Work' },
+  { href: '#design', label: 'Design' },
   { href: '#about', label: 'About' },
   { href: '#experience', label: 'Experience' },
   { href: '#awards', label: 'Awards' },

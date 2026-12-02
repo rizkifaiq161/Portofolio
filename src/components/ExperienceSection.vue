@@ -26,7 +26,7 @@ const rows = experience.map((x) => ({
   <section id="experience" class="sec">
     <div class="wrap">
       <header class="sec-head" v-reveal>
-        <p class="label">03 — Experience</p>
+        <p class="label">04 — Experience</p>
         <h2 class="sec-title">Work, <em>design</em> &amp; community</h2>
       </header>
 

@@ -23,7 +23,7 @@ async function copy() {
 <template>
   <footer id="contact" class="contact">
     <div class="wrap">
-      <p class="label" v-reveal>05 — Contact</p>
+      <p class="label" v-reveal>06 — Contact</p>
       <h2 class="contact-title" v-reveal>Have a site in mind?<br /><em>Let's build it.</em></h2>
 
       <div class="contact-mail" v-reveal>

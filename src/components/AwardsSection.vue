@@ -9,7 +9,7 @@ const rest = awards.filter((a) => !a.featured)
   <section id="awards" class="sec">
     <div class="wrap">
       <header class="sec-head" v-reveal>
-        <p class="label">04 — Recognition</p>
+        <p class="label">05 — Recognition</p>
         <h2 class="sec-title">Awards &amp; <em>certificates</em></h2>
       </header>
 

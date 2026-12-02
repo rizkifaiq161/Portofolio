@@ -31,7 +31,7 @@ export const profile = {
   services: [
     { title: 'Company websites', text: 'Fast, hand-coded sites with real product pages, galleries and WhatsApp-ready contact.' },
     { title: 'Web apps & dashboards', text: 'Maps, charts and data views that turn raw numbers into something people can read.' },
-    { title: 'Design & content', text: 'Layout, visual identity, and content plans — from a teaser video to a posting calendar.' },
+    { title: 'UI design & content', text: 'Figma prototypes, visual identity and content plans — from app flows to a posting calendar.' },
   ],
 }
 
@@ -48,7 +48,7 @@ export const skills = [
   { group: 'Build', items: ['HTML', 'CSS', 'JavaScript', 'Vue', 'Vue Router', 'Nuxt', 'Tailwind CSS', 'Vite', 'Git'] },
   { group: 'Data & deploy', items: ['Node.js', 'Leaflet', 'Chart.js', 'GitHub Actions', 'Vercel', 'Cloudflare Workers'] },
   { group: 'Data', items: ['Python', 'Excel', 'Data entry', 'Gemini API'] },
-  { group: 'Content', items: ['Digital Media', 'Content Creator', 'Social Media Marketing', 'Visual design'] },
+  { group: 'Design & content', items: ['Figma', 'UI/UX design', 'Prototyping', 'Digital Media', 'Content Creator', 'Social Media Marketing'] },
   { group: 'Also worked with', items: ['Spring Boot', 'Keycloak', 'Odoo'] },
 ]
 
@@ -157,4 +157,42 @@ export const certificates = [
   { title: 'The Fundamentals of Digital Marketing', by: 'Google Digital Garage', date: 'Jun 2023' },
   { title: 'Intro to Digital Marketing', by: 'RevoU', date: 'Jun 2023' },
   { title: 'Asean Data Science Explorers', by: 'ASEAN Foundation', date: 'May 2023' },
+]
+
+// ── DESIGN WORK (Figma) ─────────────────────────────────────
+// image:  cover image in /public/designs/ (16:10). Leave '' to show the drawn phone mockup.
+// figma:  link to the file or prototype — set sharing to "Anyone with the link can view".
+export const designs = [
+  {
+    slug: 'smartcare',
+    title: 'SmartCare Portal',
+    context: 'Customer Relationship Management — final project',
+    client: 'PT PLN (Persero) UP3 Pondok Kopi',
+    year: '2026',
+    platform: 'Web + mobile',
+    summary: 'Outage reporting and field-crew coordination, from customer to control room.',
+    description:
+      'A CRM concept covering seven use cases. Customers report and track outages in a mobile app, field officers receive and close work orders (SPK), and staff run a web portal with geo-clustered route scheduling, a ticket coordination board, CC 123 escalation, an SLA compliance dashboard and crew analytics.',
+    stats: ['7 use cases', '16 mobile screens', '9 web screens'],
+    tools: ['Figma', 'Prototyping', 'Components'],
+    accent: '#0B4A7A',
+    image: '/designs/smartcare.webp',
+    figma: 'https://www.figma.com/design/Vh17jU5psU5jteTBcXQy9d/TK-CRM?node-id=15-60',
+  },
+  {
+    slug: 'skinsmart',
+    title: 'SkinSmart',
+    context: 'Digital Product Management — final project',
+    client: '',
+    year: '2025',
+    platform: 'Mobile app',
+    summary: 'A skincare companion that reads the ingredient list for you.',
+    description:
+      'A high-fidelity mobile prototype refined over three iterations: a personal skin profile, face scan, product scanning with an ingredient breakdown matched to your skin concerns, personalised product recommendations, a wishlist, and chat consultations and appointments with dermatologists.',
+    stats: ['3 design iterations', 'Hi-fi prototype', 'Component library'],
+    tools: ['Figma', 'Prototyping', 'Iterative design'],
+    accent: '#A9714F',
+    image: '/designs/skinsmart.webp',
+    figma: 'https://www.figma.com/design/yvjcRIRzZsh2jp0Zl5vzNP/PPD-TK2?node-id=0-1',
+  },
 ]

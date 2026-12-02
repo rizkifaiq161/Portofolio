@@ -7,7 +7,7 @@ import { profile, skills, education } from '../data/profile'
     <div class="wrap">
       <div class="about">
         <div class="about-side" v-reveal>
-          <p class="label">02 — About</p>
+          <p class="label">03 — About</p>
           <div class="about-photo">
             <img v-if="profile.photo" :src="profile.photo" :alt="`Portrait of ${profile.name}`" />
             <span v-else aria-hidden="true">{{ profile.initials }}</span>
