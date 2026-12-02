@@ -39,7 +39,7 @@ export const profile = {
 export const facts = [
   { value: '1st', label: 'Gemastik XVII 2024, ICT Business Development' },
   { value: '3 yrs', label: 'at PT Rizki Mitra Gemilang' },
-  { value: '7', label: 'awards & medals' },
+  { value: '8', label: 'awards & medals' },
   { value: '6', label: 'certifications' },
 ]
 
@@ -80,14 +80,14 @@ export const projects = [
   {
     slug: 'karhutla',
     title: 'KarhutlaTracker',
-    kind: 'Web app · Web In Action 2026',
+    kind: 'Web app · Top 5, Web In Action 2026',
     role: 'Team KarhutlaOps',
     year: '2026',
     url: 'karhutla-tracker.vercel.app',
-    summary: "Indonesia's fire hotspots, monitored from orbit.",
+    summary: "Indonesia's fire hotspots, monitored from orbit — Top 5 of 198 teams at MIA 2026.",
     description:
       'A public dashboard that turns satellite heat detections into maps, trends and warnings anyone can read — with a weekly report card for 38 provinces and hotspot density per 1,000 km² so big and small provinces compare fairly. A Node.js pipeline on GitHub Actions pulls NASA FIRMS data every 3 hours. Google Gemini writes the daily national and per-province summaries, but every number is computed by the system: each summary is auto-checked for the correct hotspot count and falls back to a template if it fails.',
-    highlights: ['38 provinces', 'Data every 3 h', 'Fact-checked AI summaries'],
+    highlights: ['Top 5 of 198 teams', '38 provinces', 'Fact-checked AI summaries'],
     stack: ['Vue 3', 'Vite', 'Vue Router', 'Tailwind CSS v4', 'Leaflet', 'Chart.js', 'Node.js', 'GitHub Actions', 'Gemini', 'Vercel'],
     variant: 'map',
     accent: '#E2541C',
@@ -142,6 +142,7 @@ export const education = {
 // featured: true → shown big at the top of the list
 export const awards = [
   { title: '1st Place, ICT Business Development', event: 'Gemastik XVII 2024', by: 'Ministry of Research, Technology and Higher Education', date: 'Sep 2024', featured: true },
+  { title: 'Top 5 of 198 Teams, Web In Action', event: 'Multimedia In Action (MIA) 2026 — national UI/UX & web development competition', by: 'Multimedia UPN Veteran Jakarta', date: 'Nov 2026' },
   { title: 'Best Group Project', event: 'Novo Club — Digital Campaign Troops', by: 'ParagonCorp', date: 'Aug 2023' },
   { title: 'Top 30 Best Scientific Paper', event: 'Karya Tulis Terbaik', by: 'Pemuda Indonesia Center', date: 'Dec 2021' },
   { title: '1st Place, Mathematics', event: 'Jakarta Utara level', by: 'Kompetisi Sains Madrasah', date: 'Sep 2021' },
