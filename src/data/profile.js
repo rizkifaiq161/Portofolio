@@ -65,7 +65,7 @@ export const projects = [
     kind: 'Company website',
     role: 'Design & development',
     year: '2026',
-    url: 'rmg-website.rizkifaiq960.workers.dev',
+    url: 'https://rizkimitragemilang.vercel.app/',
     summary: 'Container sales, rental and modification — North Jakarta.',
     description:
       'Rebuilt the company site from WordPress into a hand-coded Nuxt site. A photo slider hero, a catalog of five container types, an ISO size table with a comparison diagram, a four-step order process, a 16-photo gallery, client logos, an FAQ, and pre-filled WhatsApp quote buttons throughout.',
