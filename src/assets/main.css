@@ -1918,3 +1918,9 @@ em {
     transform: none;
   }
 }
+
+/* hero intro waits for the loading screen to finish */
+html.is-loading .line > span,
+html.is-loading .in {
+  animation-play-state: paused;
+}

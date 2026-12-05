@@ -1,5 +1,6 @@
 <script setup>
 import { designs } from '../data/profile'
+import ToolList from './ToolList.vue'
 
 const pad = (n) => String(n).padStart(2, '0')
 </script>
@@ -72,9 +73,7 @@ const pad = (n) => String(n).padStart(2, '0')
               <li v-for="s in d.stats" :key="s">{{ s }}</li>
             </ul>
             <div class="design-foot">
-              <ul class="tags">
-                <li v-for="t in d.tools" :key="t">{{ t }}</li>
-              </ul>
+              <ToolList :items="d.tools" />
               <a :href="d.figma" target="_blank" rel="noopener" class="arrow-link">
                 View in Figma
                 <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>

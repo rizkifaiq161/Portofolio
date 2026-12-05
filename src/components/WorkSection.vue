@@ -1,6 +1,7 @@
 <script setup>
 import { projects } from '../data/profile'
 import SiteMock from './SiteMock.vue'
+import ToolList from './ToolList.vue'
 
 const linkLabels = { live: 'Visit live site', code: 'Source code', case: 'Case study' }
 const pad = (n) => String(n).padStart(2, '0')
@@ -35,9 +36,7 @@ const hasLinks = (p) => Object.values(p.links).some(Boolean)
               <li v-for="h in p.highlights" :key="h">{{ h }}</li>
             </ul>
             <div class="work-foot">
-              <ul class="tags">
-                <li v-for="s in p.stack" :key="s">{{ s }}</li>
-              </ul>
+              <ToolList :items="p.stack" />
               <p v-if="hasLinks(p)" class="work-links">
                 <template v-for="(url, key) in p.links" :key="key">
                   <a v-if="url" :href="url" target="_blank" rel="noopener" class="arrow-link">

@@ -1,5 +1,6 @@
 <script setup>
 import { profile, skills, education } from '../data/profile'
+import ToolList from './ToolList.vue'
 </script>
 
 <template>
@@ -37,9 +38,7 @@ import { profile, skills, education } from '../data/profile'
           <div class="skills" v-reveal>
             <div v-for="g in skills" :key="g.group" class="skill-group">
               <h3 class="label">{{ g.group }}</h3>
-              <ul class="tags">
-                <li v-for="s in g.items" :key="s">{{ s }}</li>
-              </ul>
+              <ToolList :items="g.items" variant="tiles" />
             </div>
           </div>
         </div>
