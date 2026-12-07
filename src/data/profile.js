@@ -1,6 +1,5 @@
 // ─────────────────────────────────────────────────────────────
 //  ALL PORTFOLIO CONTENT LIVES HERE.
-//  Edit this file to change text, projects, experience, etc.
 // ─────────────────────────────────────────────────────────────
 
 export const profile = {
@@ -14,7 +13,6 @@ export const profile = {
   email: 'rizkifaiq960@gmail.com',
   linkedin: 'https://www.linkedin.com/in/rizki-faiq-akbar/',
   github: 'https://github.com/rizkifaiq161',
-  // Put your photo in /public (e.g. /public/me.jpg) and set photo: '/me.jpg'
   photo: '/me.jpg',
 
   intro:
@@ -30,7 +28,7 @@ export const profile = {
 
   services: [
     { title: 'Company websites', text: 'Fast, hand-coded sites with real product pages, galleries and WhatsApp-ready contact.' },
-    { title: 'Web apps & dashboards', text: 'Maps, charts and data views that turn raw numbers into something people can read.' },
+    { title: 'Web apps & backends', text: 'Dashboards, REST APIs and the testing, monitoring and deploys that keep them running.' },
     { title: 'UI design & content', text: 'Figma prototypes, visual identity and content plans — from app flows to a posting calendar.' },
   ],
 }
@@ -49,15 +47,11 @@ export const skills = [
   { group: 'Data & deploy', items: ['Node.js', 'Leaflet', 'Chart.js', 'GitHub Actions', 'Vercel', 'Cloudflare Workers'] },
   { group: 'Data', items: ['Python', 'Excel', 'Data entry', 'Gemini API'] },
   { group: 'Design & content', items: ['Figma', 'UI/UX design', 'Prototyping', 'Digital Media', 'Content Creator', 'Social Media Marketing'] },
-  { group: 'Also worked with', items: ['Spring Boot', 'Keycloak', 'Odoo'] },
+  { group: 'Backend & DevOps', items: ['Java', 'Spring Boot', 'JUnit', 'k6', 'Docker', 'GitLab CI/CD', 'AWS EC2', 'Prometheus', 'Grafana'] },
+  { group: 'Also worked with', items: ['Keycloak', 'Odoo'] },
 ]
 
 // ── PROJECTS ─────────────────────────────────────────────────
-// variant: which drawn mockup to show ('container' | 'map' | 'paper')
-// image:   put a screenshot in /public/projects/ and set e.g. '/projects/rmg.webp'
-//          → replaces the drawn mockup (recommended! 16:10 ratio)
-// live:    true = show the real site in a scaled-down iframe instead.
-//          Only use if the site allows embedding; otherwise you'll see a blocked page.
 export const projects = [
   {
     slug: 'rmg',
@@ -65,7 +59,7 @@ export const projects = [
     kind: 'Company website',
     role: 'Design & development',
     year: '2026',
-    url: 'https://rizkimitragemilang.com/',
+    url: 'rizkimitragemilang.com',
     summary: 'Container sales, rental and modification — North Jakarta.',
     description:
       'Rebuilt the company site from WordPress into a hand-coded Nuxt site. A photo slider hero, a catalog of five container types, an ISO size table with a comparison diagram, a four-step order process, a 16-photo gallery, client logos, an FAQ, and pre-filled WhatsApp quote buttons throughout.',
@@ -96,6 +90,24 @@ export const projects = [
     links: { live: 'https://karhutla-tracker.vercel.app/', code: '' },
   },
   {
+    slug: 'simbg',
+    title: 'SIMBG Kitchen & Menu',
+    kind: 'Full-stack · Group project, Universitas Indonesia',
+    role: 'Full-stack developer, group A07',
+    year: '2026',
+    url: 'https://frontend-one-ebon-bg9u93422j.vercel.app/login?redirect=%2F',
+    summary: 'Kitchen and menu management for a free nutritious meals program — built end to end.',
+    description:
+      'The Kitchen and Menu module of SIMBG, an information system for a free nutritious meals program, built for the Enterprise Application Architecture and Programming (APAP) course. I built both the frontend (dashboard, ingredient catalogue, recipes, cycle menus and monthly cost statistics) and the REST APIs in Spring Boot for ingredients, recipes and per-school cycle menus, secured with JWT and integrated with the school, inventory and auth services. Load tests with k6 and JVM thread dumps traced a latency bottleneck to database connection-pool contention. The platform is monitored with Prometheus and Grafana on AWS EC2 and deployed with Docker and GitLab CI/CD.',
+    highlights: ['99% test coverage', 'Load-tested to 60 VUs', 'CI/CD to AWS EC2'],
+    stack: ['Java', 'Spring Boot', 'JUnit', 'k6', 'Docker', 'GitLab CI/CD', 'AWS EC2', 'Prometheus', 'Grafana'],
+    variant: 'api',
+    accent: '#2E7D5B',
+    image: '/projects/simbg.webp',
+    live: false,
+    links: { live: 'https://frontend-one-ebon-bg9u93422j.vercel.app/login?redirect=%2F', code: '' },
+  },
+  {
     slug: 'portfolio',
     title: 'This portfolio',
     kind: 'Personal site',
@@ -116,10 +128,8 @@ export const projects = [
 ]
 
 // ── EXPERIENCE ───────────────────────────────────────────────
-// s = start [year, month], e = end or null for "Present"
-// type: employment type, mode: on-site / remote
 export const experience = [
-  { role: 'Web Developer', org: 'PT Rizki Mitra Gemilang', type: 'Internship', mode: 'On-site', place: 'Jakarta', s: [2026, 1], e: null, note: 'Rebuilding the company website from WordPress into a hand-coded Nuxt site.' },
+  { role: 'Web Developer', org: 'PT Rizki Mitra Gemilang', type: 'Internship', mode: 'On-site', place: 'Jakarta', s: [2026, 1], e: null, note: 'Rebuilt the company website from WordPress into a hand-coded Nuxt site, now live at rizkimitragemilang.com.' },
   { role: 'Data Entry Specialist', org: 'PT Rizki Mitra Gemilang', type: 'Full-time', s: [2024, 1], e: null },
   { role: 'Coordinator, Brand Ambassador', org: 'Center Hub of Aspiring Individuals (CHAI Indonesia)', type: 'Full-time', mode: 'Remote', place: 'Indonesia', s: [2024, 9], e: null },
   { role: 'Designer', org: 'PT Cahaya Bumi Mentari', type: 'Internship', mode: 'Remote', place: 'Depok, Jawa Barat', s: [2024, 7], e: [2024, 11] },
@@ -135,11 +145,9 @@ export const experience = [
 export const education = {
   degree: "Bachelor's degree, Information Systems",
   school: 'Universitas Indonesia',
-  years: '2022 – 2026',
 }
 
 // ── AWARDS & CERTIFICATES ───────────────────────────────────
-// featured: true → shown big at the top of the list
 export const awards = [
   { title: '1st Place, ICT Business Development', event: 'Gemastik XVII 2024', by: 'Ministry of Research, Technology and Higher Education', date: 'Sep 2024', featured: true },
   { title: 'Top 5 of 198 Teams, Web In Action', event: 'Multimedia In Action (MIA) 2026 — national UI/UX & web development competition', by: 'Multimedia UPN Veteran Jakarta', date: 'Nov 2026' },
@@ -161,8 +169,6 @@ export const certificates = [
 ]
 
 // ── DESIGN WORK (Figma) ─────────────────────────────────────
-// image:  cover image in /public/designs/ (16:10). Leave '' to show the drawn phone mockup.
-// figma:  link to the file or prototype — set sharing to "Anyone with the link can view".
 export const designs = [
   {
     slug: 'smartcare',
